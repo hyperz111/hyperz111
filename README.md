@@ -1,3 +1,3 @@
-![jangen-jadi-kayak-dia](./images/jangen-jadi-kayak-dia.webp)
+![chuaakzz](./images/chuaakzz.webp)
 
-_Updated at Sat, 28 Nov 2026 23:24:21 GMT_
+_Updated at Sun, 29 Nov 2026 05:51:10 GMT_
