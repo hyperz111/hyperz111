@@ -1,3 +1,3 @@
-![tarik-ucapanmu-bung](./images/tarik-ucapanmu-bung.webp)
+![gak-manuk-akal](./images/gak-manuk-akal.webp)
 
-_Updated at Mon, 30 Nov 2026 06:29:15 GMT_
+_Updated at Tue, 01 Dec 2026 01:11:10 GMT_
