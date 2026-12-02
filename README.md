@@ -1,3 +1,3 @@
-![gak-manuk-akal](./images/gak-manuk-akal.webp)
+![najis-baperan](./images/najis-baperan.webp)
 
-_Updated at Tue, 01 Dec 2026 01:11:10 GMT_
+_Updated at Wed, 02 Dec 2026 01:21:17 GMT_
