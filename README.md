@@ -1,3 +1,3 @@
-![najis-baperan](./images/najis-baperan.webp)
+![hm](./images/hm.webp)
 
-_Updated at Wed, 02 Dec 2026 01:21:17 GMT_
+_Updated at Thu, 03 Dec 2026 06:21:24 GMT_
