@@ -1,3 +1,3 @@
-![gak-manuk-akal](./images/gak-manuk-akal.webp)
+![berpikir-sejenak](./images/berpikir-sejenak.webp)
 
-_Updated at Sun, 06 Dec 2026 19:54:40 GMT_
+_Updated at Mon, 07 Dec 2026 06:30:06 GMT_
