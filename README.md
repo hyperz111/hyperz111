@@ -1,3 +1,3 @@
-![berpikir-sejenak](./images/berpikir-sejenak.webp)
+![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
 
-_Updated at Mon, 07 Dec 2026 06:30:06 GMT_
+_Updated at Tue, 08 Dec 2026 01:22:25 GMT_
