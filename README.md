@@ -1,3 +1,3 @@
-![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
+![najis-baperan](./images/najis-baperan.webp)
 
-_Updated at Tue, 08 Dec 2026 17:43:34 GMT_
+_Updated at Wed, 09 Dec 2026 03:17:48 GMT_
