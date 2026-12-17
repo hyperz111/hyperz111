@@ -1,3 +1,3 @@
-![ez-men](./images/ez-men.webp)
+![tarik-ucapanmu-bung](./images/tarik-ucapanmu-bung.webp)
 
-_Updated at Wed, 16 Dec 2026 23:46:42 GMT_
+_Updated at Thu, 17 Dec 2026 04:48:36 GMT_
