@@ -1,3 +1,3 @@
-![boonk-coba-eses](./images/boonk-coba-eses.webp)
+![berpikir-sejenak](./images/berpikir-sejenak.webp)
 
-_Updated at Sun, 20 Dec 2026 11:41:43 GMT_
+_Updated at Sun, 20 Dec 2026 16:54:15 GMT_
