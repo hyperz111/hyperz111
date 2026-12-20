@@ -1,3 +1,3 @@
-![berpikir-sejenak](./images/berpikir-sejenak.webp)
+![canda-bang-nih-500](./images/canda-bang-nih-500.webp)
 
-_Updated at Sun, 20 Dec 2026 16:54:15 GMT_
+_Updated at Sun, 20 Dec 2026 21:08:37 GMT_
