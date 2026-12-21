@@ -1,3 +1,3 @@
-![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
+![ah-lu](./images/ah-lu.webp)
 
-_Updated at Mon, 21 Dec 2026 04:11:59 GMT_
+_Updated at Mon, 21 Dec 2026 14:22:36 GMT_
