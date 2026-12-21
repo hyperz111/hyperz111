@@ -1,3 +1,3 @@
-![canda-bang-nih-500](./images/canda-bang-nih-500.webp)
+![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
 
-_Updated at Sun, 20 Dec 2026 21:08:37 GMT_
+_Updated at Mon, 21 Dec 2026 04:11:59 GMT_
