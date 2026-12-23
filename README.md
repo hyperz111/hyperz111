@@ -1,3 +1,3 @@
-![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
+![hehehehe](./images/hehehehe.webp)
 
-_Updated at Tue, 22 Dec 2026 22:46:01 GMT_
+_Updated at Wed, 23 Dec 2026 04:56:19 GMT_
