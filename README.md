@@ -1,3 +1,3 @@
-![jangen-jadi-kayak-dia](./images/jangen-jadi-kayak-dia.webp)
+![lari-cok](./images/lari-cok.webp)
 
-_Updated at Wed, 23 Dec 2026 13:10:34 GMT_
+_Updated at Wed, 23 Dec 2026 22:36:55 GMT_
