@@ -1,3 +1,3 @@
-![berpikir-sejenak](./images/berpikir-sejenak.webp)
+![ah-lu](./images/ah-lu.webp)
 
-_Updated at Sat, 26 Dec 2026 12:30:34 GMT_
+_Updated at Sat, 26 Dec 2026 21:26:00 GMT_
