@@ -1,3 +1,3 @@
-![kalo-gwe-malu-tuh](./images/kalo-gwe-malu-tuh.webp)
+![ampun](./images/ampun.webp)
 
-_Updated at Fri, 25 Dec 2026 22:30:14 GMT_
+_Updated at Sat, 26 Dec 2026 04:46:15 GMT_
