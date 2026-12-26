@@ -1,3 +1,3 @@
-![ampun](./images/ampun.webp)
+![berpikir-sejenak](./images/berpikir-sejenak.webp)
 
-_Updated at Sat, 26 Dec 2026 04:46:15 GMT_
+_Updated at Sat, 26 Dec 2026 12:30:34 GMT_
