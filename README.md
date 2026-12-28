@@ -1,3 +1,3 @@
-![lari-cok](./images/lari-cok.webp)
+![gacor-kang](./images/gacor-kang.webp)
 
-_Updated at Sun, 27 Dec 2026 21:54:32 GMT_
+_Updated at Mon, 28 Dec 2026 04:57:28 GMT_
