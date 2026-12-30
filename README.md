@@ -1,3 +1,3 @@
-![pura-pura-gak-liat](./images/pura-pura-gak-liat.jpeg)
+![tarik-ucapanmu-bung](./images/tarik-ucapanmu-bung.webp)
 
-_Updated at Wed, 30 Dec 2026 13:44:10 GMT_
+_Updated at Wed, 30 Dec 2026 23:17:59 GMT_
