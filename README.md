@@ -1,3 +1,3 @@
-![kalo-gwe-malu-tuh](./images/kalo-gwe-malu-tuh.webp)
+![lawack](./images/lawack.webp)
 
-_Updated at Tue, 29 Dec 2026 23:08:35 GMT_
+_Updated at Wed, 30 Dec 2026 05:08:25 GMT_
