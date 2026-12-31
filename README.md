@@ -1,3 +1,3 @@
-![boonk-coba-eses](./images/boonk-coba-eses.webp)
+![jangen-jadi-kayak-dia](./images/jangen-jadi-kayak-dia.webp)
 
-_Updated at Thu, 31 Dec 2026 05:11:52 GMT_
+_Updated at Thu, 31 Dec 2026 07:21:19 GMT_
